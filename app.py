@@ -39,18 +39,3 @@ if st.session_state.animals:
       st.write(animal["description"])
 else:
   st.info("The gallery is empty. Please add animals!")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
