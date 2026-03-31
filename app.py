@@ -4,6 +4,7 @@ st.title("Gallery with favourite animals")
 if "animals" not in st.session_state:
   st.session_state.animals=[]
 st.header("Add new animal")
+
 name=st.text_imput("Name of the animal")
 description=st.text_area("Description of the animal")
 image_url=st.text_imput("URL of the image")
