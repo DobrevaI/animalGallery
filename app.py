@@ -5,9 +5,9 @@ if "animals" not in st.session_state:
   st.session_state.animals=[]
 st.header("Add new animal")
 
-name=st.text_imput("Name of the animal")
+name=st.text_input("Name of the animal")
 description=st.text_area("Description of the animal")
-image_url=st.text_imput("URL of the image")
+image_url=st.text_input("URL of the image")
 if st.button("Add"):
   if name and description and image_url:
     st.session_state.animals.append({
